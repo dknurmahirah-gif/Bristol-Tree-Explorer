@@ -3,8 +3,14 @@
 ## User Needs
 
 ### User stories
-TODO: Write brief user stories to explain how various actors would interact with the system to accomplish a goal.
-    Express these in the form from agile development:- As a (role) I want (goal) so that (benefit).
+**UC1: View the widest tree**
+As a resident, I want to see the trees with the widest trunks, so that I can easily find and visit the largest and most impressive landmark trees in Bristol.
+
+**UC2: View a tree on the map**
+As a resident, I want to see where a tree is, so that I can locate its spot on the map and see what landmarks or paths are nearby.
+
+**UC3: Filter by species**
+As a resident, I want to filter the trees by species, so that I can just browse through the information I need instead of scrolling through every tree.
 
 ### Actors
 TODO: List and describe the actors/users for this product.
