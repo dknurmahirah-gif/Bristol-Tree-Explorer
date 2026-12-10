@@ -22,6 +22,7 @@ As a resident, I want to filter the trees by species, so that I can just browse 
 - **Maintainer** – the creator and developer, responsible for building, updating and maintaining the application to ensure it functions correctly.
 
 ### Use Cases
+_**UC1 – View widest trees**_
 | UC1 | View widest trees | 
 | -------------------------------------- | ------------------- |
 | **Description** | **Goal**: To allow residents to discover the 10 widest trees. <br> **Source**: UC1 user story and Business Benefits section in the Planning document. |
@@ -31,6 +32,8 @@ As a resident, I want to filter the trees by species, so that I can just browse 
 | **Variations** | 2a. If the platform is unavailable, the system displays an error message and an option to retry. <br> 3a. If a trunk width is missing or cannot be converted into a number, the system excludes the tree from the ranking. |
 | **Issues** | Trunk widths are stored as text and may contain inconsistent formats or spelling errors. |
 
+
+_**UC2 – View a Tree on the Map**_
 | UC2 | View a tree on the map | 
 | -------------------------------------- | ------------------- |
 | **Description** | **Goal**: To allow residents to locate a tree on the map and see nearby landmarks and paths. <br> **Source**: UC2 user story and Business Benefits section in the Planning document. |
