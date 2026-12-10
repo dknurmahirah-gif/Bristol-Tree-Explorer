@@ -22,26 +22,41 @@ As a resident, I want to filter the trees by species, so that I can just browse 
 - **Maintainer** – the creator and developer, responsible for building, updating and maintaining the application to ensure it functions correctly.
 
 ### Use Cases
-_**UC1 – View widest trees**_
-| UC1 | View widest trees | 
+
+_**UC1 – View the widest trees**_
+
+| UC1 | View the widest trees | 
 | -------------------------------------- | ------------------- |
-| **Description** | **Goal**: To allow residents to discover the 10 widest trees. <br> **Source**: UC1 user story and Business Benefits section in the Planning document. |
+| **Description** | **Goal**: To allow residents to discover up to 10 of the widest trees. <br> **Source**: UC1 user story and Business benefits section in the Planning document. |
 | **Actors** | **Main**: Resident. <br> **Supporting**: Open Data Bristol Platform. |
-| **Assumptions** | **Before**: Resident has access to the application and the platform is available. <br> **After**: The 10 widest trees are displayed in ranked order.
-| **Steps** | 1. Resident opens the application. <br> 2. System requests tree records with trunk widths of at least 100 cm from the Open Data Bristol Platform. <br> 3. System extracts numerical widths, ranks the trees and displays the top 10 with their common name, site name and trunk width. <br> 4. Resident may select a tree to view it on the map (UC2). |
+| **Assumptions** | **Before**: Resident has access to the application and the platform is available. <br> **After**: Up to 10 of the widest trees are displayed in ranked order. |
+| **Steps** | 1. Resident opens the application. <br> 2. System requests tree records with trunk widths of at least 100 cm from the Open Data Bristol Platform. <br> 3. System extracts numerical widths, ranks the trees and displays up to 10 trees with their common name, site name and trunk width. <br> 4. Resident may select a tree to view it on the map (UC2). |
 | **Variations** | 2a. If the platform is unavailable, the system displays an error message and an option to retry. <br> 3a. If a trunk width is missing or cannot be converted into a number, the system excludes the tree from the ranking. |
 | **Issues** | Trunk widths are stored as text and may contain inconsistent formats or spelling errors. |
 
 
-_**UC2 – View a Tree on the Map**_
+_**UC2 – View a tree on the map**_
+
 | UC2 | View a tree on the map | 
 | -------------------------------------- | ------------------- |
-| **Description** | **Goal**: To allow residents to locate a tree on the map and see nearby landmarks and paths. <br> **Source**: UC2 user story and Business Benefits section in the Planning document. |
-| **Actors** | **Main**: Resident. <br> **Supporting**: Map Service. |
-| **Assumptions** | **Before**: A tree has been selected and the Map Service is available. <br> **After**: The map displays the tree’s location and details.
-| **Steps** | 1. Resident selects a tree. <br> 2. System requests the map from the Map Service. <br> 3. System displays the map with the tree’s location marked, its details and nearby landmarks and paths. <br> 4. Resident may move or zoom the map. |
-| **Variations** | 2a. If the Map Service is unavailable, the system displays the tree’s details without the map and shows an error message. |
+| **Description** | **Goal**: To allow residents to locate a tree on the map and see nearby landmarks and paths. <br> **Source**: UC2 user story and Business benefits section in the Planning document. |
+| **Actors** | **Main**: Resident. <br> **Supporting**: Map service. |
+| **Assumptions** | **Before**: A tree has been selected and the Map service is available. <br> **After**: The map displays the tree’s location and details. |
+| **Steps** | 1. Resident selects a tree. <br> 2. System requests the map from the Map service. <br> 3. System displays the map with the tree’s location marked, its details and nearby landmarks and paths. <br> 4. Resident may move or zoom the map. |
+| **Variations** | 2a. If the Map service is unavailable, the system displays the tree’s details without the map and shows an error message. |
 | **Issues** | The marker is only as accurate as the location recorded by the council. |
+
+
+_**UC3 – Filter by species**_
+
+| UC3 | Filter by species | 
+| -------------------------------------- | ------------------- |
+| **Description** | **Goal**: To allow residents to find up to 10 trees of a selected species. <br> **Source**: UC3 user story and Business benefits section in the Planning document. |
+| **Actors** | **Main**: Resident. <br> **Supporting**: Open Data Bristol Platform. |
+| **Assumptions** | **Before**: The Resident has opened the application and the platform is available. <br> **After**: Up to 10 matching trees with trunk widths of at least 100 cm are displayed in ranked order. |
+| **Steps** | 1. Resident opens the species filter. <br> 2. System requests, cleans and displays the available species names from the Open Data Bristol Platform. <br> 3. Resident selects a species. <br> 4. System requests matching tree records with trunk widths of at least 100 cm, ranks them by width and displays up to 10 trees. |
+| **Variations** | 2a, 4a. If the platform is unavailable, the system displays an error message and an option to retry. <br> 4b. If no trees match the selected species and minimum width, the system displays a "No wide trees found" message. |
+| **Issues** | Species names may contain missing values, inconsistent formatting or trailing spaces. |
 
 
 TODO: Your Use-Case diagram should include all use-cases.
