@@ -13,7 +13,13 @@ As a resident, I want to see where a tree is, so that I can locate its spot on t
 As a resident, I want to filter the trees by species, so that I can just browse through the information I need instead of scrolling through every tree.
 
 ### Actors
-TODO: List and describe the actors/users for this product.
+- **Resident** – the user who is interested in exploring, learning about, and discovering information about trees in Bristol.
+
+- **Open Data Bristol Platform** – the data provider that supplies the tree dataset and makes the information publicly accessible. 
+
+- **Map service** – the service that provides the map background, including streets, parks, paths and landmarks, on which the application displays tree locations.
+
+- **Maintainer** – the creator and developer, responsible for building, updating and maintaining the application to ensure it functions correctly.
 
 ### Use Cases
 TODO: Describe each use case (at least one per team member).
