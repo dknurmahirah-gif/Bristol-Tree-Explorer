@@ -3,7 +3,7 @@
 ## User Needs
 
 ### User stories
-**UC1: View the widest tree –**
+**UC1: View the widest trees –**
 As a resident, I want to see the trees with the widest trunks, so that I can easily find and visit the largest and most impressive landmark trees in Bristol.
 
 **UC2: View a tree on the map –**
@@ -59,9 +59,9 @@ _**UC3 – Filter by species**_
 | **Issues** | Species names may contain missing values, inconsistent formatting or trailing spaces. |
 
 
-TODO: Your Use-Case diagram should include all use-cases.
 
-![Insert your Use-Case Diagram Here](images/use-case.png)
+
+![Use case diagram for Bristol Tree Explorer](images/use-case.png)
 
 ## Software Requirements Specification
 ### Functional requirements
