@@ -54,7 +54,7 @@ _**UC3 – Filter by species**_
 | **Description** | **Goal**: To allow residents to find up to 10 trees of a selected species. <br> **Source**: UC3 user story and Business benefits section in the Planning document. |
 | **Actors** | **Main**: Resident. <br> **Supporting**: Open Data Bristol Platform. |
 | **Assumptions** | **Before**: The Resident has opened the application and the platform is available. <br> **After**: Up to 10 matching trees with trunk widths of at least 100 cm are displayed in ranked order. |
-| **Steps** | 1. Resident opens the species filter. <br> 2. System requests, cleans and displays the available species names from the Open Data Bristol Platform. <br> 3. Resident selects a species. <br> 4. System requests matching tree records with trunk widths of at least 100 cm, ranks them by width and displays up to 10 trees. |
+| **Steps** | 1. Resident opens the species filter. <br> 2. System requests, cleans and displays the available species names from the Open Data Bristol Platform. <br> 3. Resident selects a species. <br> 4. System requests matching tree records with trunk widths of at least 100 cm, ranks them by width and displays up to 10 trees. <br> 5. Resident may select a tree to view it on the map (UC2). |
 | **Variations** | 2a, 4a. If the platform is unavailable, the system displays an error message and an option to retry. <br> 4b. If no trees match the selected species and minimum width, the system displays a "No wide trees found" message. |
 | **Issues** | Species names may contain missing values, inconsistent formatting or trailing spaces. |
 
