@@ -83,7 +83,10 @@ _**UC3 – Filter by species**_
 
 
 ### Non-Functional Requirements
-TODO: Consider one or more [quality attributes](https://en.wikipedia.org/wiki/ISO/IEC_9126) to suggest a small number of non-functional requirements.
-Give each non-functional requirement a unique ID. e.g. NFR1, NFR2, ...
 
-Indicate which UC the requirement comes from.
+| ID | Quality | Requirement | Use case |
+| --- | --- | --- | --- |
+| NFR1 | Efficiency | The system shall display the tree results within 5 seconds after receiving a response from the Open Data Bristol Platform. | UC1, UC3 |
+| NFR2 | Usability | The system shall display trunk widths with the unit "cm" and show "Not recorded" when a tree's common name or site name is missing. | UC1, UC2, UC3 |
+| NFR3 | Portability | The system shall display its content without horizontal scrolling on screens with a minimum width of 360 pixels. | UC1, UC2, UC3 |
+| NFR4 | Compliance | The system shall display an attribution to the Open Government Licence version 3.0 in the application footer. | UC1, UC2, UC3 |
