@@ -65,10 +65,21 @@ _**UC3 – Filter by species**_
 
 ## Software Requirements Specification
 ### Functional requirements
-TODO: create a list of functional requirements. 
-    e.g. "The system shall ..."
-    Give each functional requirement a unique ID. e.g. FR1, FR2, ...
-    Indicate which UC the requirement comes from.
+
+| ID | Requirement | Use case |
+| --- | --- | --- |
+| FR1 | The system shall request tree records with trunk widths of at least 100 cm from the Open Data Bristol Platform. | UC1 |
+| FR2 | The system shall convert trunk width values into numbers and rank the trees from widest to narrowest. | UC1 |
+| FR3 | The system shall display up to 10 of the widest trees, showing each tree's common name, site name and trunk width. | UC1 |
+| FR4 | The system shall exclude trees with missing trunk widths or widths that cannot be converted into numbers from the ranking. | UC1 |
+| FR5 | The system shall display an error message and allow the resident to retry when the Open Data Bristol Platform is unavailable. | UC1, UC3 |
+| FR6 | The system shall allow the resident to select a tree from the results to view its location on the map. | UC1, UC2, UC3 |
+| FR7 | The system shall display a map showing the selected tree's location, details and nearby landmarks and paths. | UC2 |
+| FR8 | The system shall allow the resident to move and zoom the map. | UC2 |
+| FR9 | The system shall display the selected tree's details and an error message when the Map service is unavailable. | UC2 |
+| FR10 | The system shall present a cleaned list of available species from which the resident can select a species. | UC3 |
+| FR11 | The system shall display up to 10 of the widest trees belonging to the selected species, with trunk widths of at least 100 cm. | UC3 |
+| FR12 | The system shall display the message "No wide trees found" when no trees match the selected species and minimum trunk width. | UC3 |
 
 
 ### Non-Functional Requirements
